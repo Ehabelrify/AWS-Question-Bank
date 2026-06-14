@@ -1,0 +1,818 @@
+[
+  {
+    "phrase": "Data warehouse",
+    "service": "Amazon Redshift"
+  },
+  {
+    "phrase": "Immediate retrieval + durable + low cost",
+    "service": "Amazon S3"
+  },
+  {
+    "phrase": "Archive + can wait hours",
+    "service": "Amazon S3 Glacier"
+  },
+  {
+    "phrase": "Serverless compute",
+    "service": "AWS Lambda"
+  },
+  {
+    "phrase": "Fault tolerant + stateless + short duration",
+    "service": "Spot Instances"
+  },
+  {
+    "phrase": "No commitment + default pricing",
+    "service": "On-Demand Instances"
+  },
+  {
+    "phrase": "1–3 year commitment",
+    "service": "Reserved Instances"
+  },
+  {
+    "phrase": "Dedicated physical server",
+    "service": "Dedicated Hosts / Dedicated Instances"
+  },
+  {
+    "phrase": "API calls + audit trail + who did what",
+    "service": "AWS CloudTrail"
+  },
+  {
+    "phrase": "Performance metrics + logs + alarms",
+    "service": "Amazon CloudWatch"
+  },
+  {
+    "phrase": "Trace/debug serverless",
+    "service": "AWS X-Ray"
+  },
+  {
+    "phrase": "Threat detection + network/account activity",
+    "service": "Amazon GuardDuty"
+  },
+  {
+    "phrase": "Resource config compliance",
+    "service": "AWS Config"
+  },
+  {
+    "phrase": "SSL/TLS certificates",
+    "service": "AWS Certificate Manager (ACM)"
+  },
+  {
+    "phrase": "Single-tenant + cryptographic keys",
+    "service": "AWS CloudHSM"
+  },
+  {
+    "phrase": "Multi-tenant key management",
+    "service": "AWS KMS"
+  },
+  {
+    "phrase": "Temporary + limited-privilege credentials",
+    "service": "AWS STS"
+  },
+  {
+    "phrase": "Social login / federated identity",
+    "service": "Amazon Cognito"
+  },
+  {
+    "phrase": "Multiple accounts + single bill",
+    "service": "AWS Organizations"
+  },
+  {
+    "phrase": "Set spending targets + alerts",
+    "service": "AWS Budgets"
+  },
+  {
+    "phrase": "Analyze/visualize past spending",
+    "service": "AWS Cost Explorer"
+  },
+  {
+    "phrase": "Estimate costs before deployment",
+    "service": "AWS Pricing Calculator"
+  },
+  {
+    "phrase": "Cost tracking per project",
+    "service": "Cost Allocation Tags"
+  },
+  {
+    "phrase": "IaC + templates",
+    "service": "AWS CloudFormation"
+  },
+  {
+    "phrase": "NFS/SMB protocol + backed by S3",
+    "service": "Storage Gateway File Gateway"
+  },
+  {
+    "phrase": "Tape backup + existing workflows",
+    "service": "Storage Gateway Tape Gateway"
+  },
+  {
+    "phrase": "iSCSI block storage",
+    "service": "Storage Gateway Volume Gateway"
+  },
+  {
+    "phrase": "Multiple VPCs + single hub connection",
+    "service": "AWS Transit Gateway"
+  },
+  {
+    "phrase": "Two VPCs directly",
+    "service": "VPC Peering"
+  },
+  {
+    "phrase": "HTTP attacks + web application",
+    "service": "AWS WAF"
+  },
+  {
+    "phrase": "DDoS protection",
+    "service": "AWS Shield"
+  },
+  {
+    "phrase": "Content delivery + low latency globally",
+    "service": "Amazon CloudFront + Edge Locations"
+  },
+  {
+    "phrase": "MySQL/PostgreSQL + auto-scaling",
+    "service": "Amazon Aurora"
+  },
+  {
+    "phrase": "NoSQL",
+    "service": "Amazon DynamoDB"
+  },
+  {
+    "phrase": "In-memory caching",
+    "service": "Amazon ElastiCache"
+  },
+  {
+    "phrase": "Real-time data streaming",
+    "service": "Amazon Kinesis"
+  },
+  {
+    "phrase": "Virtual desktop / app streaming",
+    "service": "Amazon AppStream 2.0 / Amazon WorkSpaces"
+  },
+  {
+    "phrase": "Rightsizing + best practice checks",
+    "service": "AWS Trusted Advisor"
+  },
+  {
+    "phrase": "Accidental deletion/overwrite recovery",
+    "service": "S3 Versioning"
+  },
+  {
+    "phrase": "Prevent deletion + compliance (WORM)",
+    "service": "S3 Object Lock"
+  },
+  {
+    "phrase": "Unknown/mixed access patterns",
+    "service": "S3 Intelligent-Tiering"
+  },
+  {
+    "phrase": "High availability + RDS",
+    "service": "Multi-AZ Deployment"
+  },
+  {
+    "phrase": "Read performance + RDS",
+    "service": "Read Replicas"
+  },
+  {
+    "phrase": "Automatically adjust EC2 capacity",
+    "service": "EC2 Auto Scaling"
+  },
+  {
+    "phrase": "Distribute traffic across instances",
+    "service": "Elastic Load Balancing (ELB)"
+  },
+  {
+    "phrase": "CLI/API access",
+    "service": "Access Keys"
+  },
+  {
+    "phrase": "Console login",
+    "service": "Username + Password"
+  },
+  {
+    "phrase": "SSH into EC2",
+    "service": "Key Pair"
+  },
+  {
+    "phrase": "Physical infrastructure + network devices",
+    "service": "AWS responsibility"
+  },
+  {
+    "phrase": "Data + access permissions + IAM",
+    "service": "Customer responsibility"
+  },
+  {
+    "phrase": "Microservices + independent components",
+    "service": "Loose Coupling"
+  },
+  {
+    "phrase": "Encrypt at rest",
+    "service": "SSE-KMS / SSE-S3"
+  },
+  {
+    "phrase": "Encrypt in transit",
+    "service": "TLS / SSL"
+  },
+  {
+    "phrase": "SQL injection / XSS / HTTP attacks",
+    "service": "AWS WAF"
+  },
+  {
+    "phrase": "DDoS attacks",
+    "service": "AWS Shield"
+  },
+  {
+    "phrase": "Lower costs from aggregate/high purchase volumes",
+    "service": "Economies of scale"
+  },
+  {
+    "phrase": "Analyze instance performance + cost savings",
+    "service": "Rightsizing"
+  },
+  {
+    "phrase": "Store source code / version control",
+    "service": "AWS CodeCommit"
+  },
+  {
+    "phrase": "Full control of OS / patch management",
+    "service": "Amazon EC2"
+  },
+  {
+    "phrase": "Compare costs before deployment",
+    "service": "AWS Pricing Calculator"
+  },
+  {
+    "phrase": "Exabytes + SQL + data warehouse + data lake",
+    "service": "Amazon Redshift Spectrum"
+  },
+  {
+    "phrase": "Serverless + connect multiple data sources + no code",
+    "service": "Amazon EventBridge"
+  },
+  {
+    "phrase": "Store database credentials + secure",
+    "service": "AWS Secrets Manager"
+  },
+  {
+    "phrase": "Temporary + federated credentials",
+    "service": "AWS STS"
+  },
+  {
+    "phrase": "Orchestrate Lambda functions + workflow",
+    "service": "AWS Step Functions"
+  },
+  {
+    "phrase": "Portfolio of approved IT services",
+    "service": "AWS Service Catalog"
+  },
+  {
+    "phrase": "Dedicated private connection + colocation",
+    "service": "AWS Direct Connect"
+  },
+  {
+    "phrase": "Fast setup + secure + on-premises to AWS",
+    "service": "AWS Site-to-Site VPN"
+  },
+  {
+    "phrase": "Managed + network protection + across VPCs",
+    "service": "AWS Network Firewall"
+  },
+  {
+    "phrase": "URL path routing + load balancer",
+    "service": "Application Load Balancer"
+  },
+  {
+    "phrase": "TCP/UDP + extreme performance + load balancer",
+    "service": "Network Load Balancer"
+  },
+  {
+    "phrase": "IaC + programming languages (Python, TypeScript)",
+    "service": "AWS CDK"
+  },
+  {
+    "phrase": "IaC + JSON/YAML templates",
+    "service": "AWS CloudFormation"
+  },
+  {
+    "phrase": "Repeatable infrastructure + multiple environments",
+    "service": "AWS CloudFormation"
+  },
+  {
+    "phrase": "BI dashboards + ML insights",
+    "service": "Amazon QuickSight"
+  },
+  {
+    "phrase": "Enterprise search + ML-powered",
+    "service": "Amazon Kendra"
+  },
+  {
+    "phrase": "Serverless + SQL + query S3 directly",
+    "service": "Amazon Athena"
+  },
+  {
+    "phrase": "Carbon emissions + sustainability tracking",
+    "service": "AWS Customer Carbon Footprint Tool"
+  },
+  {
+    "phrase": "CAF perspectives",
+    "service": "Business, People, Governance, Platform, Security, Operations"
+  },
+  {
+    "phrase": "Centralize operational data + automate EC2 tasks",
+    "service": "AWS Systems Manager"
+  },
+  {
+    "phrase": "Physical isolation + dedicated server",
+    "service": "Dedicated Hosts"
+  },
+  {
+    "phrase": "Specific AZ + reserve capacity",
+    "service": "Zonal Reserved Instances"
+  },
+  {
+    "phrase": "Region-wide discount + no capacity reservation",
+    "service": "Regional Reserved Instances"
+  },
+  {
+    "phrase": "Data residency + specific country",
+    "service": "AWS Regions"
+  },
+  {
+    "phrase": "Compliance reports + PCI DSS / SOC / ISO",
+    "service": "AWS Artifact"
+  },
+  {
+    "phrase": "Third-party software + buy/deploy on AWS",
+    "service": "AWS Marketplace"
+  },
+  {
+    "phrase": "Full virtual desktop",
+    "service": "Amazon WorkSpaces"
+  },
+  {
+    "phrase": "Stream individual applications",
+    "service": "Amazon AppStream 2.0"
+  },
+  {
+    "phrase": "Specific customer access to S3 subset",
+    "service": "S3 Access Points"
+  },
+  {
+    "phrase": "Steady-state + long-term + known config",
+    "service": "Reserved Instances"
+  },
+  {
+    "phrase": "Control Tower + how it creates resources",
+    "service": "AWS CloudFormation"
+  },
+  {
+    "phrase": "Global services",
+    "service": "CloudFront, Route 53, IAM, Organizations"
+  },
+  {
+    "phrase": "Public subnet",
+    "service": "Internet Gateway + Route Table"
+  },
+  {
+    "phrase": "Private subnet + outbound internet",
+    "service": "NAT Gateway"
+  },
+  {
+    "phrase": "Aurora database engines",
+    "service": "MySQL + PostgreSQL only"
+  },
+  {
+    "phrase": "Forecast future spending",
+    "service": "Cost Explorer"
+  },
+  {
+    "phrase": "Automated actions + cost threshold",
+    "service": "AWS Budgets Actions"
+  },
+  {
+    "phrase": "Subnet + control traffic",
+    "service": "Network ACLs"
+  },
+  {
+    "phrase": "Instance level + control traffic",
+    "service": "Security Groups"
+  },
+  {
+    "phrase": "Monitor traffic (no blocking)",
+    "service": "VPC Flow Logs"
+  },
+  {
+    "phrase": "Minimize capital investment + no hardware upgrade",
+    "service": "Trade CapEx for OpEx"
+  },
+  {
+    "phrase": "Configuration changes + history + how resources were modified",
+    "service": "AWS Config"
+  },
+  {
+    "phrase": "Scale up/down quickly + acquire/release as needed",
+    "service": "Elasticity"
+  },
+  {
+    "phrase": "Legally obligated to keep data on-premises + use AWS",
+    "service": "AWS Outposts"
+  },
+  {
+    "phrase": "Connects technology and business (CAF)",
+    "service": "People perspective (TBC)"
+  },
+  {
+    "phrase": "Rotate + manage + retrieve credentials",
+    "service": "AWS Secrets Manager"
+  },
+  {
+    "phrase": "High availability + disaster recovery + automatic failover",
+    "service": "Reliability pillar"
+  },
+  {
+    "phrase": "Shared file system + on-premises + AWS Cloud",
+    "service": "Amazon EFS"
+  },
+  {
+    "phrase": "Deploy to on-premises servers",
+    "service": "CodeDeploy + OpsWorks"
+  },
+  {
+    "phrase": "Maximum spending limit + alerts",
+    "service": "AWS Budgets"
+  },
+  {
+    "phrase": "1-hour response time + minimum plan",
+    "service": "Business Support"
+  },
+  {
+    "phrase": "24/7 chat + no infra event management + cost-effective",
+    "service": "Business Support"
+  },
+  {
+    "phrase": "Centralize governance + consolidate payments",
+    "service": "AWS Organizations"
+  },
+  {
+    "phrase": "Run code in response to S3 event",
+    "service": "AWS Lambda"
+  },
+  {
+    "phrase": "EC2 includes OS patching",
+    "service": "Always wrong (customer's responsibility)"
+  },
+  {
+    "phrase": "Governance + compliance + auditing + account activities",
+    "service": "AWS CloudTrail"
+  },
+  {
+    "phrase": "Improved availability + decreased latency globally",
+    "service": "AWS Global Accelerator"
+  },
+  {
+    "phrase": "EFS + FSx storage type",
+    "service": "File storage"
+  },
+  {
+    "phrase": "Add compute when needed + automatic failover",
+    "service": "Reliability pillar"
+  },
+  {
+    "phrase": "iSCSI + block storage + on-premises",
+    "service": "Storage Gateway Volume Gateway"
+  },
+  {
+    "phrase": "Streaming data + load into S3/Redshift",
+    "service": "Kinesis Data Firehose"
+  },
+  {
+    "phrase": "Chatbot + conversational AI",
+    "service": "Amazon Lex"
+  },
+  {
+    "phrase": "Infrastructure automation tools",
+    "service": "CloudFormation + OpsWorks"
+  },
+  {
+    "phrase": "Lowest latency to customers",
+    "service": "Deploy in Region closest to customers"
+  },
+  {
+    "phrase": "Per-socket / per-core licenses + physical isolation",
+    "service": "Dedicated Hosts"
+  },
+  {
+    "phrase": "Create copies of resources across Regions",
+    "service": "AWS CloudFormation"
+  },
+  {
+    "phrase": "Troubleshoot network connectivity + IP traffic",
+    "service": "VPC Flow Logs"
+  },
+  {
+    "phrase": "Container orchestration + cluster management",
+    "service": "Amazon ECS"
+  },
+  {
+    "phrase": "Efficient use of compute + evolving technology decisions",
+    "service": "Performance Efficiency pillar"
+  },
+  {
+    "phrase": "Operations perspective capability",
+    "service": "Performance & capacity management"
+  },
+  {
+    "phrase": "PII + sensitive data discovery + S3",
+    "service": "Amazon Macie"
+  },
+  {
+    "phrase": "Custom dashboards + metrics + monitor",
+    "service": "Amazon CloudWatch"
+  },
+  {
+    "phrase": "High availability + low latency within a Region",
+    "service": "Availability Zones"
+  },
+  {
+    "phrase": "Forecast future traffic + ML + proactive scaling",
+    "service": "Predictive Scaling"
+  },
+  {
+    "phrase": "Security at subnet level",
+    "service": "Network ACLs"
+  },
+  {
+    "phrase": "Encrypt data stored by AWS services + manage keys",
+    "service": "AWS KMS"
+  },
+  {
+    "phrase": "Product recommendations + ML + real-time",
+    "service": "Amazon Personalize"
+  },
+  {
+    "phrase": "No/intermittent internet + process locally + ship to AWS",
+    "service": "AWS Snowball Edge"
+  },
+  {
+    "phrase": "Multiple isolated networks in same account",
+    "service": "Amazon VPC"
+  },
+  {
+    "phrase": "Partial migration EC2 to serverless + flexibility",
+    "service": "Compute Savings Plans"
+  },
+  {
+    "phrase": "Cannot be interrupted + short/infrequent",
+    "service": "On-Demand Instances"
+  },
+  {
+    "phrase": "Stateless + occasional downtime + parallel compute",
+    "service": "Spot Instances"
+  },
+  {
+    "phrase": "infrequently used + archives + long-term backups",
+    "service": "S3 Glacier Flexible Retrieval"
+  },
+  {
+    "phrase": "Thousands of VPCs + multiple accounts + hub",
+    "service": "AWS Transit Gateway"
+  },
+  {
+    "phrase": "CloudTrail + design principle",
+    "service": "Traceability"
+  },
+  {
+    "phrase": "SQL injection + XSS + ALB",
+    "service": "AWS WAF"
+  },
+  {
+    "phrase": "Hybrid storage + on-premises + seamlessly use AWS Cloud storage",
+    "service": "AWS Storage Gateway"
+  },
+  {
+    "phrase": "Virtual firewall + instance level",
+    "service": "Security Groups"
+  },
+  {
+    "phrase": "Multiple VPCs + different Regions + on-premises + efficient",
+    "service": "AWS Transit Gateway"
+  },
+  {
+    "phrase": "Architectural and operational reviews + Senior Cloud Support Engineers",
+    "service": "Enterprise Support"
+  },
+  {
+    "phrase": "Restrict services + API actions + member accounts",
+    "service": "AWS Organizations (SCPs)"
+  },
+  {
+    "phrase": "Lower resiliency + single AZ + rapid access + duplicate data",
+    "service": "S3 One Zone-IA"
+  },
+  {
+    "phrase": "Compare on-premises vs AWS costs + before migration",
+    "service": "AWS Pricing Calculator"
+  },
+  {
+    "phrase": "No need to estimate/guess future capacity",
+    "service": "Elasticity"
+  },
+  {
+    "phrase": "Free S3 transfers: inbound from internet + to EC2 same Region",
+    "service": "S3 pricing — free"
+  },
+  {
+    "phrase": "Centrally manage AWS + on-premises + inventory + commands + patch",
+    "service": "AWS Systems Manager"
+  },
+  {
+    "phrase": "Monitor AWS service limits",
+    "service": "AWS Trusted Advisor"
+  },
+  {
+    "phrase": "Static website + least effort + no servers",
+    "service": "Amazon S3"
+  },
+  {
+    "phrase": "Automate + manage + secure + multi-account + guardrails",
+    "service": "AWS Control Tower"
+  },
+  {
+    "phrase": "Scale connectivity + thousands of VPCs",
+    "service": "AWS Transit Gateway"
+  },
+  {
+    "phrase": "DDoS + AWS expert assistance + Shield Response Team",
+    "service": "AWS Shield Advanced"
+  },
+  {
+    "phrase": "Storage device decommissioning",
+    "service": "AWS responsibility"
+  },
+  {
+    "phrase": "Data in transit security + data integrity",
+    "service": "Customer responsibility"
+  },
+  {
+    "phrase": "Can be interrupted + infrequent + optimize cost",
+    "service": "Spot Instances"
+  },
+  {
+    "phrase": "EC2 accessing AWS services + no long-term credentials",
+    "service": "IAM Role"
+  },
+  {
+    "phrase": "Developer Support plan + need help",
+    "service": "AWS Support case"
+  },
+  {
+    "phrase": "VPN connection to VPC",
+    "service": "Virtual Private Gateway"
+  },
+  {
+    "phrase": "Load balance traffic",
+    "service": "Elastic Load Balancer"
+  },
+  {
+    "phrase": "RDS endpoint stays same + AZ failure + automatic failover",
+    "service": "RDS Multi-AZ"
+  },
+  {
+    "phrase": "Distribute traffic across EC2 instances",
+    "service": "Elastic Load Balancing"
+  },
+  {
+    "phrase": "Trusted Advisor categories",
+    "service": "C-P-S-F-S (Cost, Performance, Security, Fault Tolerance, Service Quotas)"
+  },
+  {
+    "phrase": "Root user only tasks",
+    "service": "Close account, change support plan, enable MFA delete"
+  },
+  {
+    "phrase": "Built-in redundancy + continue despite component failure",
+    "service": "Fault tolerance"
+  },
+  {
+    "phrase": "Copy S3 data between accounts + retain metadata",
+    "service": "S3 Replication"
+  },
+  {
+    "phrase": "Application deployment process + CI/CD",
+    "service": "AWS CodePipeline"
+  },
+  {
+    "phrase": "Reduce EC2 costs",
+    "service": "Spot (flexible) + Reserved (sustained)"
+  },
+  {
+    "phrase": "Cross-region application traffic",
+    "service": "Amazon Route 53"
+  },
+  {
+    "phrase": "Track unauthorized API calls",
+    "service": "AWS CloudTrail"
+  },
+  {
+    "phrase": "Audit resource configurations + non-compliant + notify changes",
+    "service": "AWS Config"
+  },
+  {
+    "phrase": "Increase availability + EC2",
+    "service": "Multiple AZs in same Region"
+  },
+  {
+    "phrase": "S3 backup to another Region",
+    "service": "S3 Cross-Region Replication (CRR)"
+  },
+  {
+    "phrase": "HA workload + regional disaster recovery",
+    "service": "Multiple AZs (HA) + different Region (DR)"
+  },
+  {
+    "phrase": "Managed PostgreSQL + OLTP",
+    "service": "Amazon RDS"
+  },
+  {
+    "phrase": "OLTP vs OLAP",
+    "service": "RDS/Aurora vs Redshift/Athena"
+  },
+  {
+    "phrase": "Bootstrap script + launch EC2",
+    "service": "EC2 user data"
+  },
+  {
+    "phrase": "Container service + serverless + no server management",
+    "service": "AWS Fargate"
+  },
+  {
+    "phrase": "Read Replicas vs Multi-AZ RDS",
+    "service": "Read Replicas = read perf + DR; Multi-AZ = HA + failover"
+  },
+  {
+    "phrase": "Move on-premises to AWS (financial)",
+    "service": "CapEx → OpEx"
+  },
+  {
+    "phrase": "Highly available architecture pattern",
+    "service": "Loosely coupled components"
+  },
+  {
+    "phrase": "Global Accelerator + static IPs + non-HTTP",
+    "service": "AWS Global Accelerator"
+  },
+  {
+    "phrase": "IAM + different regions + global",
+    "service": "IAM is already global, nothing to do"
+  },
+  {
+    "phrase": "User sign-up + sign-in + web/mobile apps",
+    "service": "Amazon Cognito"
+  },
+  {
+    "phrase": "Deploy and scale web apps + PaaS",
+    "service": "AWS Elastic Beanstalk"
+  },
+  {
+    "phrase": "Build + train + deploy custom ML models",
+    "service": "Amazon SageMaker"
+  },
+  {
+    "phrase": "Audit requests to S3 bucket",
+    "service": "S3 Access Logs"
+  },
+  {
+    "phrase": "S3 bucket policy element: WHO gets access",
+    "service": "Principal"
+  },
+  {
+    "phrase": "Components of Site-to-Site VPN",
+    "service": "Virtual Private Gateway + Customer Gateway"
+  },
+  {
+    "phrase": "Short-term + spiky + unpredictable + cannot be interrupted",
+    "service": "On-Demand Instances"
+  },
+  {
+    "phrase": "Pilot + trial + one month + customer-facing",
+    "service": "On-Demand Instances"
+  },
+  {
+    "phrase": "Hypervisor updates",
+    "service": "AWS responsibility"
+  },
+  {
+    "phrase": "Persistent storage + file system + EC2",
+    "service": "Amazon EBS"
+  },
+  {
+    "phrase": "Unlink member account from Organizations",
+    "service": "Member account must meet standalone requirements"
+  },
+  {
+    "phrase": "AWS Security announcements",
+    "service": "AWS Security Bulletins"
+  },
+  {
+    "phrase": "SOC 2 report + auditors",
+    "service": "AWS Artifact"
+  }
+]

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS Cloud Practitioner (CLF-C02) Question Bank</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-mark">AWS</span>
+      <span class="brand-title">CLF-C02 Question Bank</span>
+    </div>
+    <nav class="main-nav">
+      <a href="#home" data-view="home">Home</a>
+      <a href="#study" data-view="study">Study</a>
+      <a href="#cheatsheets" data-view="cheatsheets">Cheat Sheets</a>
+      <a href="#quiz" data-view="quiz">Quiz Mode</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="site-footer">
+  <p>AWS Certified Cloud Practitioner (CLF-C02) Interactive Question Bank — for study purposes only. Not affiliated with AWS.</p>
+</footer>
+
+<!-- View templates -->
+<template id="tpl-home">
+  <section class="view view-home">
+    <div class="hero">
+      <h1>AWS Cloud Practitioner (CLF-C02) Question Bank</h1>
+      <p class="hero-sub">Study by exam domain, master keyword tricks, compare related services, and test yourself with full-featured Quiz Mode.</p>
+    </div>
+
+    <div class="stat-cards" id="stat-cards"></div>
+
+    <div class="domain-cards" id="domain-cards"></div>
+
+    <div class="home-actions">
+      <a href="#study" class="btn btn-primary">Start Studying</a>
+      <a href="#quiz" class="btn btn-secondary">Take a Quiz</a>
+      <a href="#cheatsheets" class="btn btn-secondary">Browse Cheat Sheets</a>
+    </div>
+  </section>
+</template>
+
+<template id="tpl-study">
+  <section class="view view-study">
+    <h1>Study Mode</h1>
+    <div class="study-controls">
+      <input type="search" id="search-input" placeholder="Search questions, services, keywords...">
+      <div class="domain-filters" id="domain-filters"></div>
+    </div>
+    <p class="result-count" id="result-count"></p>
+    <div class="question-list" id="question-list"></div>
+  </section>
+</template>
+
+<template id="tpl-cheatsheets">
+  <section class="view view-cheatsheets">
+    <h1>Cheat Sheets</h1>
+    <div class="cheatsheet-tabs">
+      <button class="tab-btn active" data-tab="keywords">Keyword Cheat Sheet</button>
+      <button class="tab-btn" data-tab="comparisons">Comparison Tables</button>
+    </div>
+
+    <div class="tab-panel" id="tab-keywords">
+      <input type="search" id="keyword-search" placeholder="Search keywords or services...">
+      <div class="keyword-table-wrap">
+        <table class="keyword-table">
+          <thead><tr><th>Keyword / Phrase</th><th>Always Think</th></tr></thead>
+          <tbody id="keyword-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tab-panel hidden" id="tab-comparisons">
+      <div id="comparisons-list"></div>
+    </div>
+  </section>
+</template>
+
+<template id="tpl-quiz">
+  <section class="view view-quiz">
+    <h1>Quiz Mode</h1>
+    <div id="quiz-container"></div>
+  </section>
+</template>
+
+<!-- Reusable question card template -->
+<template id="tpl-question-card">
+  <div class="question-card">
+    <div class="question-header">
+      <span class="question-domain-badge"></span>
+      <span class="question-id"></span>
+    </div>
+    <p class="question-text"></p>
+    <div class="options-list"></div>
+    <div class="answer-panel hidden">
+      <p class="correct-answer-line"></p>
+      <p class="explanation"></p>
+      <div class="distractors"></div>
+      <p class="keyword-trick"></p>
+    </div>
+  </div>
+</template>
+
+<script src="js/app.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>
